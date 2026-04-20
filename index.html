@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lelaya Thai Massage | Traditional Thai Massage in Hobart CBD</title>
+<meta name="description" content="Wat Po-trained therapists bringing 2,500 years of Thai healing tradition to the heart of Hobart CBD. Book your authentic Thai massage today.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --deep-brown: #1a0e06;
+  --rich-brown: #2a1506;
+  --warm-brown: #3d2010;
+  --gold: #c5a55a;
+  --gold-light: #d4b96a;
+  --gold-pale: #e8d5a0;
+  --dark-red: #8b2d2d;
+  --deep-red: #6b1c1c;
+  --forest-green: #2d5a3d;
+  --sage-green: #4a7a5a;
+  --cream: #f5f0e8;
+  --white: #fefdfb;
+  --text-dark: #1a0e06;
+  --text-light: #f5f0e8;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--text-dark);
+  background: var(--white);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+/* ─── NAV ─── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background: rgba(26, 14, 6, 0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(197, 165, 90, 0.15);
+  transition: all 0.3s ease;
+}
+
+.nav-inner {
+  max-width: 1200px; margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 12px 24px;
+}
+
+.nav-logo {
+  display: flex; align-items: center; gap: 12px;
+  text-decoration: none;
+}
+
+.nav-logo img {
+  height: 44px; width: 44px; object-fit: contain;
+}
+
+.nav-logo span {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.35rem; font-weight: 400; letter-spacing: 0.03em;
+  color: var(--gold);
+}
+
+.nav-links {
+  display: flex; align-items: center; gap: 32px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: var(--gold-pale); text-decoration: none;
+  font-size: 0.85rem; font-weight: 400; letter-spacing: 0.06em;
+  text-transform: uppercase;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover { color: var(--gold); }
+
+.nav-cta {
+  background: var(--dark-red) !important;
+  color: var(--white) !important;
+  padding: 10px 24px !important;
+  border-radius: 4px;
+  font-weight: 500 !important;
+  letter-spacing: 0.08em !important;
+  transition: background 0.2s !important;
+}
+
+.nav-cta:hover { background: var(--deep-red) !important; }
+
+.mobile-toggle {
+  display: none; background: none; border: none; cursor: pointer;
+  flex-direction: column; gap: 5px;
+}
+.mobile-toggle span {
+  display: block; width: 24px; height: 2px; background: var(--gold);
+  transition: 0.3s;
+}
+
+/* ─── HERO ─── */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--deep-brown);
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute; inset: 0;
+  background: url('https://lelayathaimassage.com.au/attachments/Slider/3b0be484-f540-48fd-4b28-9acc120d7324/lelaya27.jpg?template=generic') center/cover no-repeat;
+  opacity: 0.35;
+  filter: brightness(0.7);
+}
+
+.hero-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(26,14,6,0.7) 0%,
+    rgba(26,14,6,0.4) 40%,
+    rgba(26,14,6,0.8) 100%
+  );
+}
+
+.hero-content {
+  position: relative; z-index: 2;
+  text-align: center;
+  max-width: 800px;
+  padding: 0 24px;
+}
+
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(197,165,90,0.12);
+  border: 1px solid rgba(197,165,90,0.3);
+  border-radius: 100px;
+  padding: 8px 20px;
+  margin-bottom: 32px;
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+}
+
+.hero-badge svg {
+  width: 14px; height: 14px; fill: var(--gold);
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 6vw, 4.2rem);
+  font-weight: 300;
+  color: var(--white);
+  line-height: 1.15;
+  margin-bottom: 24px;
+}
+
+.hero h1 em {
+  font-style: italic;
+  color: var(--gold);
+}
+
+.hero-sub {
+  font-size: 1.1rem;
+  color: rgba(245,240,232,0.75);
+  line-height: 1.7;
+  max-width: 560px;
+  margin: 0 auto 40px;
+  font-weight: 300;
+}
+
+.hero-buttons {
+  display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;
+}
+
+.btn-primary {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--dark-red);
+  color: var(--white);
+  padding: 16px 36px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: all 0.25s;
+  border: none; cursor: pointer;
+}
+
+.btn-primary:hover {
+  background: var(--deep-red);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(139,45,45,0.3);
+}
+
+.btn-secondary {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: transparent;
+  color: var(--gold);
+  padding: 16px 36px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border: 1px solid rgba(197,165,90,0.4);
+  transition: all 0.25s;
+}
+
+.btn-secondary:hover {
+  border-color: var(--gold);
+  background: rgba(197,165,90,0.08);
+}
+
+.hero-proof {
+  margin-top: 48px;
+  display: flex; align-items: center; justify-content: center; gap: 32px;
+  flex-wrap: wrap;
+}
+
+.hero-proof-item {
+  display: flex; align-items: center; gap: 8px;
+  color: rgba(245,240,232,0.6);
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+}
+
+.hero-proof-item .stars {
+  color: var(--gold);
+  font-size: 0.9rem;
+}
+
+.hero-proof-divider {
+  width: 1px; height: 20px;
+  background: rgba(197,165,90,0.25);
+}
+
+/* ─── TRUST BAR ─── */
+.trust-bar {
+  background: var(--rich-brown);
+  padding: 28px 24px;
+  border-bottom: 1px solid rgba(197,165,90,0.1);
+}
+
+.trust-bar-inner {
+  max-width: 1000px; margin: 0 auto;
+  display: flex; align-items: center; justify-content: center;
+  gap: 48px; flex-wrap: wrap;
+}
+
+.trust-item {
+  display: flex; align-items: center; gap: 12px;
+  color: var(--gold-pale);
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+}
+
+.trust-item svg {
+  width: 20px; height: 20px;
+  stroke: var(--gold);
+  fill: none;
+  stroke-width: 1.5;
+  flex-shrink: 0;
+}
+
+/* ─── SECTION SHARED ─── */
+section { padding: 100px 24px; }
+
+.section-label {
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--dark-red);
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.section-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 300;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  color: var(--text-dark);
+}
+
+.section-subtitle {
+  font-size: 1.05rem;
+  color: #6b5e52;
+  line-height: 1.7;
+  max-width: 600px;
+  font-weight: 300;
+}
+
+/* ─── STORY SECTION ─── */
+.story {
+  background: var(--white);
+}
+
+.story-grid {
+  max-width: 1200px; margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.story-images {
+  position: relative;
+}
+
+.story-img-main {
+  width: 100%;
+  border-radius: 8px;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  box-shadow: 0 24px 64px rgba(26,14,6,0.15);
+}
+
+.story-img-accent {
+  position: absolute;
+  bottom: -24px; right: -24px;
+  width: 200px; height: 200px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 4px solid var(--white);
+  box-shadow: 0 12px 32px rgba(26,14,6,0.2);
+}
+
+.story-credential {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: var(--cream);
+  padding: 12px 20px;
+  border-radius: 6px;
+  margin-top: 28px;
+  font-size: 0.85rem;
+  color: var(--warm-brown);
+  border-left: 3px solid var(--gold);
+}
+
+/* ─── SERVICES ─── */
+.services {
+  background: var(--cream);
+}
+
+.services-header {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 64px;
+}
+
+.services-grid {
+  max-width: 1200px; margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.service-card {
+  background: var(--white);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 48px rgba(26,14,6,0.12);
+}
+
+.service-card img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+}
+
+.service-card-body {
+  padding: 24px;
+}
+
+.service-card h3 {
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: var(--rich-brown);
+  margin-bottom: 8px;
+}
+
+.service-card p {
+  font-size: 0.88rem;
+  color: #7a6e62;
+  line-height: 1.6;
+  font-weight: 300;
+}
+
+.service-tag {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--forest-green);
+  font-weight: 600;
+}
+
+.services-cta {
+  text-align: center;
+  margin-top: 48px;
+}
+
+/* ─── EXPERIENCE SECTION (image grid) ─── */
+.experience {
+  background: var(--deep-brown);
+  padding: 100px 24px;
+}
+
+.experience-header {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 64px;
+}
+
+.experience-header .section-label { color: var(--gold); }
+.experience-header .section-title { color: var(--white); }
+.experience-header .section-subtitle { color: rgba(245,240,232,0.6); margin: 0 auto; }
+
+.experience-grid {
+  max-width: 1200px; margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: auto auto;
+  gap: 12px;
+}
+
+.exp-img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  border-radius: 6px;
+  transition: transform 0.4s;
+}
+
+.exp-img:hover { transform: scale(1.03); }
+
+.exp-item { overflow: hidden; border-radius: 6px; }
+.exp-item:nth-child(1) { grid-column: span 2; grid-row: span 2; }
+.exp-item:nth-child(1) .exp-img { aspect-ratio: 1; }
+.exp-item:nth-child(n+2) .exp-img { aspect-ratio: 4/3; }
+
+/* ─── TESTIMONIALS ─── */
+.testimonials {
+  background: var(--white);
+}
+
+.testimonials-header {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 64px;
+}
+
+.testimonials-grid {
+  max-width: 1100px; margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.testimonial-card {
+  background: var(--cream);
+  padding: 36px;
+  border-radius: 8px;
+  position: relative;
+}
+
+.testimonial-stars {
+  color: var(--gold);
+  font-size: 1rem;
+  margin-bottom: 16px;
+  letter-spacing: 2px;
+}
+
+.testimonial-text {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.15rem;
+  font-style: italic;
+  color: var(--warm-brown);
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.testimonial-author {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  letter-spacing: 0.02em;
+}
+
+.testimonial-source {
+  font-size: 0.75rem;
+  color: #9a8d7f;
+  margin-top: 2px;
+}
+
+.testimonial-rating-summary {
+  text-align: center;
+  margin-top: 48px;
+  padding-top: 48px;
+  border-top: 1px solid rgba(26,14,6,0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.rating-badge {
+  display: flex; flex-direction: column; align-items: center;
+}
+
+.rating-badge .number {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 3rem;
+  font-weight: 300;
+  color: var(--text-dark);
+  line-height: 1;
+}
+
+.rating-badge .label {
+  font-size: 0.75rem;
+  color: #9a8d7f;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-top: 4px;
+}
+
+.rating-divider {
+  width: 1px; height: 48px;
+  background: rgba(26,14,6,0.1);
+}
+
+/* ─── LOCATION / CTA ─── */
+.location-cta {
+  background: var(--rich-brown);
+  padding: 100px 24px;
+  text-align: center;
+}
+
+.location-cta .section-label { color: var(--gold); }
+
+.location-cta h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 300;
+  color: var(--white);
+  margin-bottom: 20px;
+}
+
+.location-cta h2 em {
+  color: var(--gold);
+  font-style: italic;
+}
+
+.location-details {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  margin: 40px auto;
+  max-width: 800px;
+  flex-wrap: wrap;
+}
+
+.location-detail {
+  display: flex; align-items: center; gap: 10px;
+  color: var(--gold-pale);
+  font-size: 0.9rem;
+}
+
+.location-detail svg {
+  width: 18px; height: 18px;
+  stroke: var(--gold);
+  fill: none;
+  stroke-width: 1.5;
+  flex-shrink: 0;
+}
+
+.location-cta .btn-primary {
+  font-size: 1rem;
+  padding: 18px 48px;
+  margin-top: 20px;
+}
+
+.location-note {
+  margin-top: 24px;
+  font-size: 0.82rem;
+  color: rgba(245,240,232,0.4);
+  font-style: italic;
+}
+
+/* ─── FOOTER ─── */
+footer {
+  background: var(--deep-brown);
+  padding: 60px 24px 32px;
+  border-top: 1px solid rgba(197,165,90,0.1);
+}
+
+.footer-inner {
+  max-width: 1200px; margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 48px;
+}
+
+.footer-brand img {
+  height: 48px; margin-bottom: 16px;
+}
+
+.footer-brand p {
+  color: rgba(245,240,232,0.5);
+  font-size: 0.85rem;
+  line-height: 1.7;
+  max-width: 320px;
+}
+
+.footer-col h4 {
+  color: var(--gold);
+  font-size: 0.95rem;
+  font-weight: 400;
+  margin-bottom: 20px;
+  letter-spacing: 0.03em;
+}
+
+.footer-col p,
+.footer-col a {
+  color: rgba(245,240,232,0.5);
+  font-size: 0.85rem;
+  line-height: 2;
+  text-decoration: none;
+  display: block;
+}
+
+.footer-col a:hover { color: var(--gold-pale); }
+
+.footer-bottom {
+  max-width: 1200px; margin: 40px auto 0;
+  padding-top: 24px;
+  border-top: 1px solid rgba(197,165,90,0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer-bottom p {
+  color: rgba(245,240,232,0.3);
+  font-size: 0.78rem;
+}
+
+.footer-social {
+  display: flex; gap: 16px;
+}
+
+.footer-social a {
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba(197,165,90,0.2);
+  display: flex; align-items: center; justify-content: center;
+  transition: 0.2s;
+}
+
+.footer-social a:hover {
+  border-color: var(--gold);
+  background: rgba(197,165,90,0.1);
+}
+
+.footer-social svg {
+  width: 16px; height: 16px;
+  fill: var(--gold-pale);
+}
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 900px) {
+  .nav-links { display: none; }
+  .mobile-toggle { display: flex; }
+  .story-grid { grid-template-columns: 1fr; gap: 40px; }
+  .story-img-accent { display: none; }
+  .services-grid { grid-template-columns: 1fr 1fr; }
+  .testimonials-grid { grid-template-columns: 1fr; }
+  .experience-grid { grid-template-columns: 1fr 1fr; }
+  .exp-item:nth-child(1) { grid-column: span 2; }
+  .footer-inner { grid-template-columns: 1fr; }
+  .hero-proof { gap: 16px; }
+  .hero-proof-divider { display: none; }
+}
+
+@media (max-width: 600px) {
+  .services-grid { grid-template-columns: 1fr; }
+  .experience-grid { grid-template-columns: 1fr 1fr; }
+  .exp-item:nth-child(1) { grid-column: span 2; }
+  .trust-bar-inner { gap: 24px; }
+  .location-details { flex-direction: column; gap: 16px; }
+  .hero-buttons { flex-direction: column; align-items: center; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <img src="https://lelayathaimassage.com.au/attachments/Image/Layer-1_2.png?template=generic" alt="Lelaya Thai Massage Logo">
+      <span>Lelaya Thai Massage</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#our-space">Our Space</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#visit">Find Us</a></li>
+      <li><a href="https://lelayathaimassage.com.au/booking/" class="nav-cta">Book Now</a></li>
+    </ul>
+    <button class="mobile-toggle" onclick="document.querySelector('.nav-links').classList.toggle('show')" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2z"/></svg>
+      #2 Spa & Wellness in Hobart · TripAdvisor
+    </div>
+    <h1>The art of healing,<br><em>passed down 2,500 years</em></h1>
+    <p class="hero-sub">Wat Po-trained therapists. Authentic techniques. Right here in the Hobart CBD, opposite Myer on Liverpool Street.</p>
+    <div class="hero-buttons">
+      <a href="https://lelayathaimassage.com.au/booking/" class="btn-primary">
+        Book Your Session
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="#services" class="btn-secondary">Explore Services</a>
+    </div>
+    <div class="hero-proof">
+      <div class="hero-proof-item">
+        <span class="stars">★★★★★</span>
+        <span>4.8 from 172 reviews</span>
+      </div>
+      <div class="hero-proof-divider"></div>
+      <div class="hero-proof-item">
+        <span>100% recommended on Facebook</span>
+      </div>
+      <div class="hero-proof-divider"></div>
+      <div class="hero-proof-item">
+        <span>Wat Po certified therapists</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-bar-inner">
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      Trained at Wat Po Temple, Bangkok
+    </div>
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      105 Liverpool St, Hobart CBD
+    </div>
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+      0403 595 385
+    </div>
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+      Mon–Fri · 9am–6pm
+    </div>
+  </div>
+</div>
+
+<!-- STORY -->
+<section class="story">
+  <div class="story-grid">
+    <div class="story-images">
+      <img src="https://lelayathaimassage.com.au/attachments/Image/lelaya22.jpg?template=generic" alt="Traditional Thai Massage at Lelaya" class="story-img-main">
+      <img src="https://lelayathaimassage.com.au/attachments/Image/lelaya2_1.jpg?template=generic" alt="Thai Herbal Compress" class="story-img-accent">
+    </div>
+    <div class="story-text">
+      <p class="section-label">Our Heritage</p>
+      <h2 class="section-title">Trained where Thai massage <em>began</em></h2>
+      <p class="section-subtitle">Our therapists learned their craft at the Wat Po temple in Bangkok — the birthplace of Thai massage therapy and the original school that has preserved these techniques for over two millennia.</p>
+      <p class="section-subtitle" style="margin-top: 16px;">Every stretch, every pressure point, every movement follows the same traditions practiced by Thai healers for 2,500 years. No shortcuts. No diluted techniques. The real thing — brought to Hobart's doorstep.</p>
+      <div class="story-credential">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--forest-green)" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        Health fund rebates available · Remedial massage certified
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="services-header">
+    <p class="section-label">Our Services</p>
+    <h2 class="section-title">Ancient techniques for modern tension</h2>
+    <p class="section-subtitle" style="margin: 0 auto;">Every treatment follows centuries-old Thai healing traditions — adapted to exactly what your body needs today.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card">
+      <img src="https://lelayathaimassage.com.au/attachments/Image/lelaya22.jpg?template=generic" alt="Traditional Thai Massage">
+      <div class="service-card-body">
+        <h3>Traditional Thai Massage</h3>
+        <p>Full-body stretching and acupressure along the body's energy lines. Performed on a floor mat, fully clothed — the way it's been done for centuries.</p>
+        <span class="service-tag">Signature Treatment</span>
+      </div>
+    </div>
+    <div class="service-card">
+      <img src="https://lelayathaimassage.com.au/attachments/Image/IMG_4265-Custom_9.JPG?template=generic" alt="Lelaya Signature Deep Tissue">
+      <div class="service-card-body">
+        <h3>Signature Deep Tissue</h3>
+        <p>Targeted pressure that reaches the deepest layers of muscle. For the knots that have been building up all week — or all year.</p>
+        <span class="service-tag">Most Popular</span>
+      </div>
+    </div>
+    <div class="service-card">
+      <img src="https://lelayathaimassage.com.au/attachments/Image/IMG_4275-Custom-1_7.JPG?template=generic" alt="Aroma Oil Massage">
+      <div class="service-card-body">
+        <h3>Aroma Oil Massage</h3>
+        <p>Warm aromatic oils worked into every tired muscle. Long, flowing strokes that melt tension and leave skin glowing.</p>
+        <span class="service-tag">Deep Relaxation</span>
+      </div>
+    </div>
+    <div class="service-card">
+      <img src="https://lelayathaimassage.com.au/attachments/Image/lelaya25.jpg?template=generic" alt="Back, Head & Shoulder Massage">
+      <div class="service-card-body">
+        <h3>Back, Head & Shoulder</h3>
+        <p>Focused relief for desk-bound tension. Expert hands work through the knots where stress settles — neck, shoulders, upper back.</p>
+        <span class="service-tag">Office Workers' Fix</span>
+      </div>
+    </div>
+    <div class="service-card">
+      <img src="https://lelayathaimassage.com.au/attachments/Image/lelaya24.jpg?template=generic" alt="Reflexology Foot Massage">
+      <div class="service-card-body">
+        <h3>Reflexology Foot Massage</h3>
+        <p>Pressure points on the feet that connect to every organ in the body. Walk out lighter than you walked in.</p>
+        <span class="service-tag">Whole-Body Balance</span>
+      </div>
+    </div>
+    <div class="service-card">
+      <img src="https://lelayathaimassage.com.au/attachments/Image/lelaya2_1.jpg?template=generic" alt="Herbal Compress Ball">
+      <div class="service-card-body">
+        <h3>Thai Herbal Compress</h3>
+        <p>Steamed bundles of Thai medicinal herbs pressed along energy lines. Ancient plant medicine meets hands-on therapy.</p>
+        <span class="service-tag">Traditional Healing</span>
+      </div>
+    </div>
+  </div>
+  <div class="services-cta">
+    <a href="https://lelayathaimassage.com.au/booking/" class="btn-primary" style="background: var(--forest-green);">
+      Book Your Treatment
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </a>
+  </div>
+</section>
+
+<!-- EXPERIENCE / GALLERY -->
+<section class="experience" id="our-space">
+  <div class="experience-header">
+    <p class="section-label">Step Inside</p>
+    <h2 class="section-title">Your retreat in the heart of the city</h2>
+    <p class="section-subtitle">One floor up from Liverpool Street, the noise fades. Warm light, the scent of lemongrass, and hands that know exactly where you hold your tension.</p>
+  </div>
+  <div class="experience-grid">
+    <div class="exp-item">
+      <img src="https://lelayathaimassage.com.au/attachments/Slider/3b0be484-f540-48fd-4b28-9acc120d7324/lelaya29.jpg?template=generic" alt="Lelaya Thai Massage interior" class="exp-img">
+    </div>
+    <div class="exp-item">
+      <img src="https://lelayathaimassage.com.au/attachments/Slider/3b0be484-f540-48fd-4b28-9acc120d7324/lelaya16.jpg?template=generic" alt="Massage room" class="exp-img">
+    </div>
+    <div class="exp-item">
+      <img src="https://lelayathaimassage.com.au/attachments/Slider/3b0be484-f540-48fd-4b28-9acc120d7324/lelaya17.jpg?template=generic" alt="Treatment room" class="exp-img">
+    </div>
+    <div class="exp-item">
+      <img src="https://lelayathaimassage.com.au/attachments/Slider/3b0be484-f540-48fd-4b28-9acc120d7324/lelaya15.jpg?template=generic" alt="Relaxation area" class="exp-img">
+    </div>
+    <div class="exp-item">
+      <img src="https://lelayathaimassage.com.au/attachments/Slider/3b0be484-f540-48fd-4b28-9acc120d7324/lelaya26.jpg?template=generic" alt="Thai massage setup" class="exp-img">
+    </div>
+    <div class="exp-item">
+      <img src="https://lelayathaimassage.com.au/attachments/Slider/3b0be484-f540-48fd-4b28-9acc120d7324/lelaya30.jpg?template=generic" alt="Spa atmosphere" class="exp-img">
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="reviews">
+  <div class="testimonials-header">
+    <p class="section-label">What Our Guests Say</p>
+    <h2 class="section-title">172 reviews. 4.8 stars. Their words, not ours.</h2>
+  </div>
+  <div class="testimonials-grid">
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">"Absolutely sensational Thai Massage post Hike with tight calf muscles. One of the best things to experience for some self care whilst on holiday in Tasmania."</p>
+      <p class="testimonial-author">Jayne Reynolds</p>
+      <p class="testimonial-source">Google Review</p>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">"The best massage I've had. Skilled, professional and friendly staff."</p>
+      <p class="testimonial-author">Patchara Narksut</p>
+      <p class="testimonial-source">Google Review</p>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">"Amazing massage. Lovely staff. Highly recommended Lelaya Thai Massage."</p>
+      <p class="testimonial-author">Peachaya Narksut</p>
+      <p class="testimonial-source">Google Review</p>
+    </div>
+  </div>
+  <div class="testimonial-rating-summary">
+    <div class="rating-badge">
+      <span class="number">4.8</span>
+      <span class="label">Google Rating</span>
+    </div>
+    <div class="rating-divider"></div>
+    <div class="rating-badge">
+      <span class="number">172</span>
+      <span class="label">Reviews</span>
+    </div>
+    <div class="rating-divider"></div>
+    <div class="rating-badge">
+      <span class="number">#2</span>
+      <span class="label">Spa in Hobart</span>
+    </div>
+    <div class="rating-divider"></div>
+    <div class="rating-badge">
+      <span class="number">100%</span>
+      <span class="label">Facebook Recommend</span>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION CTA -->
+<section class="location-cta" id="visit">
+  <p class="section-label">Visit Us</p>
+  <h2>Five minutes from anywhere <em>in the CBD</em></h2>
+  <p style="color: rgba(245,240,232,0.6); max-width: 520px; margin: 0 auto; font-weight: 300; line-height: 1.7;">
+    Level 1, directly opposite Myer on Liverpool Street. Pop in on your lunch break, after work, or anytime the tension catches up with you.
+  </p>
+  <div class="location-details">
+    <div class="location-detail">
+      <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      Suite 8, 105 Liverpool Street, Hobart TAS 7000
+    </div>
+    <div class="location-detail">
+      <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+      0403 595 385
+    </div>
+    <div class="location-detail">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+      Mon–Fri, 9:00am – 6:00pm
+    </div>
+  </div>
+  <a href="https://lelayathaimassage.com.au/booking/" class="btn-primary">
+    Book Your Session Now
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+  </a>
+  <p class="location-note">Gift vouchers available — no expiry date</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="https://lelayathaimassage.com.au/attachments/Image/Layer-1_2.png?template=generic" alt="Lelaya Logo">
+      <p>Authentic Thai massage in the Hobart CBD. Our Wat Po-trained therapists bring 2,500 years of healing tradition to Tasmania.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <a href="https://lelayathaimassage.com.au/services/">Traditional Thai Massage</a>
+      <a href="https://lelayathaimassage.com.au/services/">Signature Deep Tissue</a>
+      <a href="https://lelayathaimassage.com.au/services/">Aroma Oil Massage</a>
+      <a href="https://lelayathaimassage.com.au/services/">Reflexology Foot Massage</a>
+      <a href="https://lelayathaimassage.com.au/services/">Herbal Compress</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <p>Suite 8, 105 Liverpool Street<br>Hobart TAS 7000</p>
+      <a href="tel:0403595385" style="margin-top:8px;">0403 595 385</a>
+      <a href="mailto:contactus@lelayathaimassage.com.au">contactus@lelayathaimassage.com.au</a>
+      <p style="margin-top: 8px;">Mon–Fri: 9am – 6pm<br>Sat–Sun: Closed</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Lelaya Thai Massage. All rights reserved.</p>
+    <div class="footer-social">
+      <a href="https://www.facebook.com/lelayathaimassage/" aria-label="Facebook">
+        <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+      </a>
+      <a href="https://www.instagram.com/lelayathaimassage/" aria-label="Instagram">
+        <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
